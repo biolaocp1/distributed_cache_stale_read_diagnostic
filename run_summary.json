@@ -1,0 +1,10 @@
+{
+  "cluster_nodes": 12,
+  "isolated_root_cause": "stale_replica_promoted_before_catchup",
+  "specific_timing_condition": "Latest write commits on primary; selected failover replica remains one version behind; rolling restart removes primary before catch-up; promotion checks liveness but not freshness.",
+  "stress_stale_reads_before_fix": 120,
+  "stress_stale_reads_after_fix": 0,
+  "rebalance_hypothesis_stale": false,
+  "connection_pool_hypothesis_stale": false,
+  "tests_passed": 7
+}
